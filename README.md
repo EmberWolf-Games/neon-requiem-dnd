@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **CURRENT PROJECT DIRECTION — December 5, 2026:** EmberWolf Games is pivoting away from Foundry VTT as the target platform for Neon Requiem. The new goal is an **independent, multi-game EmberWolf Games website and VTT ecosystem**, developed in stages: accounts and website, a reusable game-system framework, a multiplayer 2D VTT, then a separately evaluated 3D tabletop experience.
+>
+> **Start with the [platform charter](docs/platform/README.md), [Phase 0–1 preparation plan](docs/platform/PHASE-0-AND-1-PLAN.md), and [sanitized server baseline](docs/platform/SERVER-RESOURCE-BASELINE-2026-12-05.md).** No new platform software, hosting location, framework, domain, or deployment budget has yet been approved.
+>
+> The Foundry-derived code, historic technical notes, build instructions, game-design files, and pending PRs below are **preserved as legacy development work**, not the new product architecture. Do not merge, release, deploy, delete or migrate them as a consequence of this notice. The older README material below is a historical Foundry-project description and is **not a current readiness report**.
+
+---
+
 ![Neon Requiem: a lone figure and futuristic car overlook a neon-lit city](docs/assets/branding/Neon_Requiem_Title.png)
 
 ![Neon Requiem system terminal: cyberpunk, fantasy, Foundry VTT, EmberWolf Games](docs/assets/branding/terminal-header.png)

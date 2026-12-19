@@ -1,3 +1,5 @@
+> **Direction update — December 5, 2026:** Neon Requiem is now intended as the first game within a broader, platform-independent EmberWolf Games website and VTT ecosystem. See the [new platform charter](../platform/README.md) and [Phase 0–1 plan](../platform/PHASE-0-AND-1-PLAN.md). The older Foundry-specific instructions and reports in this directory are preserved as historical records, not instructions to resume Foundry development. The game-design documents remain valuable.
+
 # Neon Requiem — Project Notes
 
 This is the working home for Neon Requiem's design decisions, developer instructions and team handoffs. The system is a standalone Foundry VTT v14+ game system built from the D&D 5e rules chassis.
